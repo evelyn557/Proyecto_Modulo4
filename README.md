@@ -1,6 +1,6 @@
 # Gestor Inteligente de Clientes (GIC)
 
-Sistema integral de gestión de clientes desarrollado en Python bajo el paradigma de **Programación Orientada a Objetos (POO)** para la empresa SolutionTech. Este software permite la administración escalable, segura y estructurada de registros de clientes, diferenciando entre perfiles regulares, premium y corporativos, además de garantizar la persistencia de datos y un registro detallado de auditoría (logs).
+Sistema integral de gestión de clientes desarrollado en Python bajo el paradigma de **Programación Orientada a Objetos (POO)**. Este software permite la administración escalable, segura y estructurada de registros de clientes, diferenciando entre perfiles regulares, premium y corporativos, además de garantizar la persistencia de datos y un registro detallado de auditoría (logs).
 
 ---
 
@@ -20,7 +20,7 @@ Sistema integral de gestión de clientes desarrollado en Python bajo el paradigm
 ## Estructura del Proyecto
 
 ```text
-GIC/
+PROYECTO MÓDULO 4/
 │
 ├── Cliente.py            # Contiene la superclase Cliente y sus subclases especializadas
 ├── GestorClientes.py     # Lógica central del gestor, persistencia y sistema de logs
