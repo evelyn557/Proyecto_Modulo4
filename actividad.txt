@@ -1,0 +1,38 @@
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Editó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Eliminó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Generó archivo .txt
+Fecha: 05-08-2026 18:14:44 | Acción: Generó archivo .csv
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Editó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Eliminó cliente
+Fecha: 05-08-2026 18:14:44 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Editó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Eliminó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Generó archivo .txt
+Fecha: 05-08-2026 18:17:22 | Acción: Generó archivo .csv
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Editó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Generó archivo .csv
+Fecha: 05-08-2026 18:17:22 | Acción: Generó archivo .txt
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Eliminó cliente
+Fecha: 05-08-2026 18:17:22 | Acción: Agregó cliente

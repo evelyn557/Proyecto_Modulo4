@@ -1,0 +1,1 @@
+ID: 1 | Nombre: Carlos Actualizado | Email: carlos.nuevo@gmail.com | Teléfono: 912345678 | Dirección: Av. Providencia 123 | Puntos acumulados: 100
