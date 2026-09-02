@@ -43,11 +43,17 @@ PROYECTO MÓDULO 4/
    python GestorClientes.py
    ```
 
+   ### Evidencia de Ejecución del Sistema
+![Ejecución del Sistema](https://github.com/user-attachments/assets/2315e825-5396-4211-a85d-b92cdff10b7c)
+
 3. **Ejecución de Pruebas Unitarias**:
    Para verificar el correcto funcionamiento del sistema y la validación de errores:
    ```bash
    python -m unittest test_gestor.py
    ```
+   
+   ### Evidencia de Pruebas Unitarias
+![Ejecución de pruebas unitarias](https://github.com/user-attachments/assets/f2ccc363-1052-4e44-9a0a-85901ee9a038)
 
 
    # Documentación Técnica: Paradigma de Orientación a Objetos (POO) y Modelo UML
